@@ -1,0 +1,3584 @@
+{
+ "meta": {
+  "title": "NCTB Curriculum & Textbook Structure 2026 (Bangladesh)",
+  "schema_version": "2.0",
+  "compiled": "2026-12-30",
+  "scope": "Stages, class-wise 2026 textbook lists, SSC/HSC group structures and subject codes, assessment/grading, madrasa/technical/ethnic streams, and a crosswalk to the Guide Book BD library.",
+  "method": "NCTB static pages + Tangail.net mirror of the NCTB 2026 textbook lists (last verified 17 Oct 2026) + BDEducationManager group guide (25 Dec 2026) + ShikkhaWeb/NCTB Books subject tables + bdnews24 NCTB SSC 2026 syllabus report. Every count cross-checked against the 27-class / 506-book NCTB 2026 total.",
+  "sources": [
+   {
+    "id": "nctb-2026-list",
+    "name": "NCTB — ২০২৬ শিক্ষাবর্ষের পাঠ্যপুস্তকের তালিকা",
+    "url": "http://nctb.gov.bd/pages/static-pages/695b97ffc4774958d7b70329"
+   },
+   {
+    "id": "nctb-2026-secondary",
+    "name": "NCTB — ২০২৬ শিক্ষাবর্ষের মাধ্যমিক ও উচ্চ মাধ্যমিক স্তরের পাঠ্যপুস্তকের তালিকা",
+    "url": "http://nctb.gov.bd/pages/static-pages/695b98afc4774958d7b7044c"
+   },
+   {
+    "id": "nctb-class8",
+    "name": "NCTB — ২০২৬ শিক্ষাবর্ষের ৮ম শ্রেণির পাঠ্যপুস্তক",
+    "url": "http://nctb.gov.bd/pages/static-pages/695b9858c4774958d7b703d8"
+   },
+   {
+    "id": "nctb-class910",
+    "name": "NCTB — ২০২৬ শিক্ষাবর্ষের নবম-দশম শ্রেণির পাঠ্যপুস্তক",
+    "url": "http://nctb.gov.bd/pages/static-pages/695b99afc4774958d7b70612"
+   },
+   {
+    "id": "nctb-hsc-2026-27",
+    "name": "NCTB — ২০২৬-২৭ উচ্চ মাধ্যমিক একাদশ-দ্বাদশ শ্রেণির পাঠ্যপুস্তক",
+    "url": "http://nctb.gov.bd/pages/static-pages/6ae03d7be0cf994829342115"
+   },
+   {
+    "id": "tangail-2026",
+    "name": "Tangail.net — ২০২৬ শিক্ষাবর্ষের পাঠ্যপুস্তক (NCTB mirror, last verified 17 Oct 2026)",
+    "url": "https://tangail.net/textbooks/2026"
+   },
+   {
+    "id": "bdem-groups",
+    "name": "BDEducationManager — SSC and HSC subject list by group (updated 25 Dec 2026)",
+    "url": "https://bdeducationmanager.com/en/guide/ssc-hsc-group-subjects"
+   },
+   {
+    "id": "shikkhaweb-ssc2027",
+    "name": "ShikkhaWeb — SSC 2027 Science group subjects, marks and codes",
+    "url": "https://www.shikkhaweb.com/en/ssc/2027/science"
+   },
+   {
+    "id": "shikkhaweb-grading",
+    "name": "ShikkhaWeb — SSC Grading System (GPA 5 = 80–100)",
+    "url": "https://www.shikkhaweb.com/en/ssc/grading-system"
+   },
+   {
+    "id": "shikkhaweb-hsc",
+    "name": "ShikkhaWeb — HSC 2027 Humanities group subjects & codes; HSC 2026",
+    "url": "https://www.shikkhaweb.com/en/hsc/2027/humanities"
+   },
+   {
+    "id": "shikkhaweb-boards",
+    "name": "ShikkhaWeb — The 11 Education Boards of Bangladesh",
+    "url": "https://www.shikkhaweb.com/en/ssc/board"
+   },
+   {
+    "id": "nctbbooks-910",
+    "name": "NCTB Books — Class 9-10 (SSC) 33 textbooks",
+    "url": "https://nctbbooks.com/categories/class-nine-ten/"
+   },
+   {
+    "id": "bdnews24-ssc2026",
+    "name": "bdnews24 — Divisions return in shortened syllabus issued for 2026 SSC exams (updated 21 Aug 2026)",
+    "url": "https://bdnews24.com/education/5b17d23b6b8e"
+   },
+   {
+    "id": "shikkhaweb-board-list",
+    "name": "ShikkhaWeb — HSC 2027 Humanities group; NCTB Books — HSC Humanities book list 2027",
+    "url": "https://nctbbook.bd/hsc-humanities-group-books"
+   },
+   {
+    "id": "dt-jsc-scrapped",
+    "name": "Dhaka Tribune — JSC, JDC exams scrapped permanently (16 Jan 2023)",
+    "url": "https://www.dhakatribune.com/bangladesh/education/281159/jsc-jdc-exams-scrapped-permanently"
+   },
+   {
+    "id": "rtv-scholarship",
+    "name": "RTV Online — Scholarship Exams Returning to Previous Rules (15 Nov 2024)",
+    "url": "https://rtvonline.com/english/bangladesh/national/17850"
+   }
+  ]
+ },
+ "quick_facts": {
+  "country": "Bangladesh",
+  "regulator": "National Curriculum and Textbook Board (NCTB) — জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড",
+  "curriculum_basis": "2012 curriculum restored from 2025; the National Curriculum Framework 2021 was withdrawn in September 2024",
+  "mediums": [
+   "Bangla version (বাংলা ভার্সন)",
+   "English version (ইংরেজি ভার্সন)"
+  ],
+  "classes_2026": 27,
+  "total_textbooks_2026_all_streams": 506,
+  "book_breakdown_2026": {
+   "Pre-Primary": 4,
+   "Primary Class 1–2 (per class)": 6,
+   "Primary Class 3–5 (per class)": 18,
+   "Junior Secondary Class 6–8 (per class)": 44,
+   "Secondary Class 9–10": 66,
+   "Higher Secondary Class 11–12 (NCTB list)": 5,
+   "Madrasa Ibtedayi 1–5": "6 / 6 / 8 / 8 / 8",
+   "Madrasa Dakhil 6–8": "16 / 16 / 16",
+   "Madrasa Dakhil 9–10": 22,
+   "Technical 6–8": "1 / 1 / 1",
+   "Technical 9–10": "60 / 60",
+   "Ethnic minority": "2 pre-primary + 2 primary"
+  },
+  "boards_total": 11,
+  "general_boards": 9,
+  "specialised_boards": 2,
+  "public_exams": [
+   "SSC / Dakhil / SSC (Vocational) — Class 10",
+   "HSC / Alim / HSC (Vocational) — Class 12"
+  ],
+  "discontinued_exams": [
+   "PEC / PSC (Primary Education Completion) — scrapped (2022)",
+   "JSC / JDC (Junior School Certificate) — scrapped (2023)"
+  ]
+ },
+ "education_system": {
+  "stages_summary": [
+   {
+    "stage": "Pre-Primary",
+    "grades": "Pre-Primary (4+)",
+    "years": 1,
+    "books_2026": 4
+   },
+   {
+    "stage": "Primary",
+    "grades": "Class 1–5",
+    "years": 5,
+    "books_2026": "6 (Class 1–2) / 18 (Class 3–5) per class"
+   },
+   {
+    "stage": "Junior Secondary",
+    "grades": "Class 6–8",
+    "years": 3,
+    "books_2026": "44 per class"
+   },
+   {
+    "stage": "Secondary (SSC)",
+    "grades": "Class 9–10",
+    "years": 2,
+    "books_2026": 66
+   },
+   {
+    "stage": "Higher Secondary (HSC)",
+    "grades": "Class 11–12",
+    "years": 2,
+    "books_2026": "5 (NCTB 2026–27 list)"
+   },
+   {
+    "stage": "Madrasa",
+    "grades": "Ibtedayi 1–5, Dakhil 6–10, Alim 11–12",
+    "years": "5 + 5 + 2",
+    "books_2026": "106 (Ibtedayi + Dakhil)"
+   },
+   {
+    "stage": "Technical",
+    "grades": "Class 6–10",
+    "years": 5,
+    "books_2026": 123
+   },
+   {
+    "stage": "Ethnic minority",
+    "grades": "Pre-Primary, Primary",
+    "years": "—",
+    "books_2026": 4
+   }
+  ],
+  "boards": [
+   {
+    "name": "Dhaka",
+    "name_bn": "ঢাকা",
+    "sms_code": "DHA",
+    "website": "dhakaeducationboard.gov.bd",
+    "type": "general"
+   },
+   {
+    "name": "Rajshahi",
+    "name_bn": "রাজশাহী",
+    "sms_code": "RAJ",
+    "website": "rajshahieducationboard.gov.bd",
+    "type": "general"
+   },
+   {
+    "name": "Cumilla",
+    "name_bn": "কুমিল্লা",
+    "sms_code": "COM",
+    "website": "comillaboard.gov.bd",
+    "type": "general"
+   },
+   {
+    "name": "Jashore",
+    "name_bn": "যশোর",
+    "sms_code": "JES",
+    "website": "jessoreboard.gov.bd",
+    "type": "general"
+   },
+   {
+    "name": "Chattogram",
+    "name_bn": "চট্টগ্রাম",
+    "sms_code": "CHI",
+    "website": "bise-ctg.gov.bd",
+    "type": "general"
+   },
+   {
+    "name": "Barishal",
+    "name_bn": "বরিশাল",
+    "sms_code": "BAR",
+    "website": "barisalboard.gov.bd",
+    "type": "general"
+   },
+   {
+    "name": "Sylhet",
+    "name_bn": "সিলেট",
+    "sms_code": "SYL",
+    "website": "sylhetboard.gov.bd",
+    "type": "general"
+   },
+   {
+    "name": "Dinajpur",
+    "name_bn": "দিনাজপুর",
+    "sms_code": "DIN",
+    "website": "dinajpureducationboard.gov.bd",
+    "type": "general"
+   },
+   {
+    "name": "Mymensingh",
+    "name_bn": "ময়মনসিংহ",
+    "sms_code": "MYM",
+    "website": "mymensingheducationboard.gov.bd",
+    "type": "general"
+   },
+   {
+    "name": "Madrasah",
+    "name_bn": "মাদ্রাসা",
+    "sms_code": "MAD",
+    "website": "bmeb.gov.bd",
+    "type": "specialised"
+   },
+   {
+    "name": "Technical",
+    "name_bn": "কারিগরি",
+    "sms_code": "TEC",
+    "website": "bteb.gov.bd",
+    "type": "specialised"
+   }
+  ],
+  "public_exams": [
+   {
+    "exam": "SSC",
+    "full_name": "Secondary School Certificate",
+    "class": "10",
+    "boards": "9 general boards + Madrasah (Dakhil) + Technical (SSC Vocational)"
+   },
+   {
+    "exam": "HSC",
+    "full_name": "Higher Secondary Certificate",
+    "class": "12",
+    "boards": "9 general boards + Madrasah (Alim) + Technical (HSC Vocational / Diploma)"
+   }
+  ],
+  "grading": {
+   "scale": [
+    {
+     "marks": "80–100",
+     "grade": "A+",
+     "grade_point": 5.0
+    },
+    {
+     "marks": "70–79",
+     "grade": "A",
+     "grade_point": 4.0
+    },
+    {
+     "marks": "60–69",
+     "grade": "A-",
+     "grade_point": 3.5
+    },
+    {
+     "marks": "50–59",
+     "grade": "B",
+     "grade_point": 3.0
+    },
+    {
+     "marks": "40–49",
+     "grade": "C",
+     "grade_point": 2.0
+    },
+    {
+     "marks": "33–39",
+     "grade": "D",
+     "grade_point": 1.0
+    },
+    {
+     "marks": "0–32",
+     "grade": "F",
+     "grade_point": 0.0
+    }
+   ],
+   "pass_marks": 33,
+   "pass_rule": "At least 33 marks in every subject and separately in the practical where one is held.",
+   "gpa": "Average of grade points of all subjects (Bangla and English each count once although they have two papers).",
+   "fourth_subject_rule": "The optional (4th) subject's grade points above 2.00 are added to the total before averaging; its grade itself is not counted as a separate subject in the GPA denominator."
+  }
+ },
+ "stages": [
+  {
+   "id": "pre-primary",
+   "name_en": "Pre-Primary",
+   "name_bn": "প্রাক-প্রাথমিক",
+   "grades": [
+    "Pre-Primary (age 4+/5+)"
+   ],
+   "duration_years": 1,
+   "books_total_2026": 4,
+   "books": [
+    {
+     "title": "গল্পের বই",
+     "subject": "গল্প ও শিখন"
+    },
+    {
+     "title": "এসো আঁকিবুঁকি করি",
+     "subject": "চারু ও কারুকলা"
+    },
+    {
+     "title": "আমার বই",
+     "subject": "বাংলা"
+    },
+    {
+     "title": "এসো লিখতে শিখি",
+     "subject": "গল্প ও শিখন"
+    }
+   ],
+   "subjects": [
+    "গল্প ও শিখন",
+    "চারু ও কারুকলা",
+    "বাংলা"
+   ],
+   "note": "4 books: গল্পের বই, এসো আঁকিবুঁকি করি, আমার বই, এসো লিখতে শিখি."
+  },
+  {
+   "id": "primary",
+   "name_en": "Primary",
+   "name_bn": "প্রাথমিক",
+   "grades": [
+    "Class 1",
+    "Class 2",
+    "Class 3",
+    "Class 4",
+    "Class 5"
+   ],
+   "duration_years": 5,
+   "books_2026": {
+    "Class 1": 6,
+    "Class 2": 6,
+    "Class 3": 18,
+    "Class 4": 18,
+    "Class 5": 18
+   },
+   "structure": "Class 1–2: 3 subjects × 2 versions (Bangla & English) = 6 books; Class 3–5: 9 subjects × 2 versions = 18 books.",
+   "subjects_class_1_2": [
+    "Bangla (আমার বাংলা বই)",
+    "English (English for Today)",
+    "Mathematics (প্রাথমিক গণিত)"
+   ],
+   "subjects_class_3_5": [
+    "Bangla (আমার বাংলা বই)",
+    "English (English for Today)",
+    "Mathematics (প্রাথমিক গণিত)",
+    "Science (প্রাথমিক বিজ্ঞান)",
+    "Bangladesh and Global Studies (বাংলাদেশ ও বিশ্বপরিচয়)",
+    "Islam and Moral Education (ইসলাম শিক্ষা)",
+    "Hindu Religion and Moral Education (হিন্দুধর্ম শিক্ষা)",
+    "Buddhist Religion and Moral Education (বৌদ্ধধর্ম শিক্ষা)",
+    "Christian Religion and Moral Education (খ্রিষ্টধর্ম শিক্ষা)"
+   ]
+  },
+  {
+   "id": "junior-secondary",
+   "name_en": "Junior Secondary",
+   "name_bn": "নিম্ন মাধ্যমিক",
+   "grades": [
+    "Class 6",
+    "Class 7",
+    "Class 8"
+   ],
+   "duration_years": 3,
+   "books_2026": {
+    "Class 6": 44,
+    "Class 7": 44,
+    "Class 8": 44
+   },
+   "structure": "22 subjects × 2 versions (Bangla & English) = 44 books per class.",
+   "subjects": [
+    "Bangla 1st Paper (চারুপাঠ / সপ্তবর্ণা / সাহিত্য-কণিকা)",
+    "Bangla 2nd Paper (আনন্দপাঠ)",
+    "Bangla Grammar & Composition (বাংলা ব্যাকরণ ও নির্মিতি)",
+    "English 1st Paper (English for Today)",
+    "English 2nd Paper (English Grammar and Composition)",
+    "Mathematics (গণিত)",
+    "ICT (তথ্য ও যোগাযোগ প্রযুক্তি)",
+    "Bangladesh and Global Studies (বাংলাদেশ ও বিশ্বপরিচয়)",
+    "Science (বিজ্ঞান)",
+    "Physical Education and Health (শারীরিক শিক্ষা ও স্বাস্থ্য)",
+    "Work and Life Oriented Education (কর্ম ও জীবনমুখী শিক্ষা)",
+    "Agriculture Studies (কৃষিশিক্ষা)",
+    "Home Science (গার্হস্থ্যবিজ্ঞান)",
+    "Arts and Crafts (চারু ও কারুকলা)",
+    "Islamic Studies (ইসলাম শিক্ষা)",
+    "Hindu Religion Studies (হিন্দুধর্ম শিক্ষা)",
+    "Christian Religion Studies (খ্রীষ্টধর্ম শিক্ষা)",
+    "Buddhist Religion Studies (বৌদ্ধধর্ম শিক্ষা)",
+    "Arabic (সচিত্র আরবি পাঠ / সহজ আরবি পাঠ)",
+    "Sanskrit (সংস্কৃত)",
+    "Pali (পালি)",
+    "Music (সংগীত)"
+   ]
+  },
+  {
+   "id": "secondary-ssc",
+   "name_en": "Secondary (SSC)",
+   "name_bn": "মাধ্যমিক (এসএসসি)",
+   "grades": [
+    "Class 9",
+    "Class 10"
+   ],
+   "duration_years": 2,
+   "books_2026": {
+    "Class 9-10": 66
+   },
+   "structure": "33 subjects × 2 versions (Bangla & English) = 66 books; group system (Science, Business Studies, Humanities) from Class 9; 10 subjects per student.",
+   "groups": [
+    "Science (বিজ্ঞান)",
+    "Business Studies (ব্যবসায় শিক্ষা)",
+    "Humanities (মানবিক)"
+   ],
+   "public_exam": "SSC at the end of Class 10"
+  },
+  {
+   "id": "higher-secondary-hsc",
+   "name_en": "Higher Secondary (HSC)",
+   "name_bn": "উচ্চ মাধ্যমিক (এইচএসসি)",
+   "grades": [
+    "Class 11",
+    "Class 12"
+   ],
+   "duration_years": 2,
+   "books_2026_27": 5,
+   "structure": "7 subjects per student: Bangla, English, ICT + 3 group subjects + 1 optional (4th). NCTB 2026–27 list provides 5 textbooks (Bangla Sahityapath, Sahapath, English for Today, ICT Bangla & English versions); group subjects follow board-approved textbook lists.",
+   "nctb_2026_27_books": [
+    {
+     "title": "সাহিত্যপাঠ",
+     "subject": "বাংলা"
+    },
+    {
+     "title": "সহপাঠ",
+     "subject": "বাংলা"
+    },
+    {
+     "title": "English for Today",
+     "subject": "ইংরেজি"
+    },
+    {
+     "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+     "subject": "আইসিটি"
+    },
+    {
+     "title": "তথ্য ও যোগাযোগ প্রযুক্তি (ইংলিশ ভার্সন)",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    }
+   ],
+   "groups": [
+    "Science (বিজ্ঞান)",
+    "Business Studies (ব্যবসায় শিক্ষা)",
+    "Humanities (মানবিক)"
+   ],
+   "public_exam": "HSC at the end of Class 12"
+  },
+  {
+   "id": "madrasa",
+   "name_en": "Madrasa (Ibtedayi, Dakhil, Alim)",
+   "name_bn": "মাদ্রাসা (ইবতেদায়ি, দাখিল, আলিম)",
+   "grades": [
+    "Ibtedayi 1–5",
+    "Dakhil 6–10",
+    "Alim 11–12"
+   ],
+   "books_2026": {
+    "Ibtedayi 1": 6,
+    "Ibtedayi 2": 6,
+    "Ibtedayi 3": 8,
+    "Ibtedayi 4": 8,
+    "Ibtedayi 5": 8,
+    "Dakhil 6": 16,
+    "Dakhil 7": 16,
+    "Dakhil 8": 16,
+    "Dakhil 9-10": 22
+   },
+   "exams": [
+    "Dakhil (Class 10)",
+    "Alim (Class 12)"
+   ],
+   "board": "Bangladesh Madrasah Education Board (BMEB)",
+   "note": "JDC (Junior Dakhil Certificate, Class 8) board examination was scrapped along with JSC in 2023; assessment is school-based."
+  },
+  {
+   "id": "technical",
+   "name_en": "Technical (Vocational)",
+   "name_bn": "কারিগরি (ভোকেশনাল)",
+   "grades": [
+    "Class 6–10"
+   ],
+   "books_2026": {
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 60,
+    "10": 60
+   },
+   "exams": [
+    "SSC (Vocational)",
+    "HSC (Vocational) / Diploma in Engineering (4 years)"
+   ],
+   "board": "Bangladesh Technical Education Board (BTEB)"
+  },
+  {
+   "id": "ethnic-minorities",
+   "name_en": "Ethnic Minority Mother Tongue",
+   "name_bn": "ক্ষুদ্র নৃ-গোষ্ঠীর মাতৃভাষা",
+   "grades": [
+    "Pre-Primary",
+    "Primary"
+   ],
+   "books_2026": {
+    "Pre-Primary": 2,
+    "Primary": 2
+   },
+   "languages": [
+    "Chakma",
+    "Marma",
+    "Garo",
+    "Sadri",
+    "Tripura"
+   ]
+  }
+ ],
+ "class_textbooks_2026": {
+  "Class 1": {
+   "total_books": 6,
+   "count_bangla_version": 3,
+   "count_english_version": 3,
+   "subjects": [
+    "বাংলা",
+    "ইংরেজি",
+    "গণিত"
+   ],
+   "bangla_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "English for Today",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    }
+   ],
+   "english_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English for Today",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    }
+   ]
+  },
+  "Class 2": {
+   "total_books": 6,
+   "count_bangla_version": 3,
+   "count_english_version": 3,
+   "subjects": [
+    "বাংলা",
+    "ইংরেজি",
+    "গণিত"
+   ],
+   "bangla_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "English for Today",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    }
+   ],
+   "english_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English for Today",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    }
+   ]
+  },
+  "Class 3": {
+   "total_books": 18,
+   "count_bangla_version": 9,
+   "count_english_version": 9,
+   "subjects": [
+    "বাংলা",
+    "ইংরেজি",
+    "গণিত",
+    "বিজ্ঞান",
+    "সমাজ ও বিশ্ব",
+    "ইসলাম শিক্ষা",
+    "ধর্ম ও নৈতিক শিক্ষা"
+   ],
+   "bangla_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক বিজ্ঞান",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "খ্রিষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    }
+   ],
+   "english_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক বিজ্ঞান",
+     "subject": "বিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "খ্রিষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    }
+   ]
+  },
+  "Class 4": {
+   "total_books": 18,
+   "count_bangla_version": 9,
+   "count_english_version": 9,
+   "subjects": [
+    "বাংলা",
+    "ইংরেজি",
+    "গণিত",
+    "বিজ্ঞান",
+    "সমাজ ও বিশ্ব",
+    "ইসলাম শিক্ষা",
+    "ধর্ম ও নৈতিক শিক্ষা"
+   ],
+   "bangla_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক বিজ্ঞান",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "খ্রিষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    }
+   ],
+   "english_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক বিজ্ঞান",
+     "subject": "বিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "খ্রিষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    }
+   ]
+  },
+  "Class 5": {
+   "total_books": 18,
+   "count_bangla_version": 9,
+   "count_english_version": 9,
+   "subjects": [
+    "বাংলা",
+    "ইংরেজি",
+    "গণিত",
+    "বিজ্ঞান",
+    "সমাজ ও বিশ্ব",
+    "ইসলাম শিক্ষা",
+    "ধর্ম ও নৈতিক শিক্ষা"
+   ],
+   "bangla_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক বিজ্ঞান",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "খ্রিষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    }
+   ],
+   "english_version": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক গণিত",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "প্রাথমিক বিজ্ঞান",
+     "subject": "বিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "খ্রিষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    }
+   ]
+  },
+  "Class 6": {
+   "total_books": 44,
+   "count_bangla_version": 22,
+   "count_english_version": 22,
+   "subjects": [
+    "বাংলা",
+    "ইংরেজি",
+    "গণিত",
+    "আইসিটি",
+    "সমাজ ও বিশ্ব",
+    "বিজ্ঞান",
+    "শারীরিক শিক্ষা",
+    "কর্মমুখী শিক্ষা",
+    "কৃষি",
+    "গার্হস্থ্যবিজ্ঞান",
+    "চারু ও কারুকলা",
+    "ইসলাম শিক্ষা",
+    "ধর্ম ও নৈতিক শিক্ষা",
+    "আরবি",
+    "পাঠ্যপুস্তক"
+   ],
+   "bangla_version": [
+    {
+     "title": "চারুপাঠ",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "আনন্দপাঠ",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "English Grammar and Composition",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    },
+    {
+     "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+     "subject": "আইসিটি · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "বিজ্ঞান",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+     "subject": "শারীরিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "কর্ম ও জীবনমুখী শিক্ষা",
+     "subject": "কর্মমুখী শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "কৃষিশিক্ষা",
+     "subject": "কৃষি · বাংলা ভার্সন"
+    },
+    {
+     "title": "গার্হস্থ্যবিজ্ঞান",
+     "subject": "গার্হস্থ্যবিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "চারু ও কারুকলা",
+     "subject": "চারু ও কারুকলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "খ্রীষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "সচিত্র আরবি পাঠ",
+     "subject": "আরবি · বাংলা ভার্সন"
+    },
+    {
+     "title": "সংস্কৃত",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    },
+    {
+     "title": "পালি",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    },
+    {
+     "title": "সংগীত",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    }
+   ],
+   "english_version": [
+    {
+     "title": "চারুপাঠ",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "আনন্দপাঠ",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English Grammar and Composition",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Mathematics",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Information And Communication Technology",
+     "subject": "আইসিটি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Bangladesh And Global Studies",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Science",
+     "subject": "বিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Physical Education and Health",
+     "subject": "শারীরিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Work and Life Oriented Education",
+     "subject": "কর্মমুখী শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Agriculture Studies",
+     "subject": "কৃষি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Home Science",
+     "subject": "গার্হস্থ্যবিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Arts and Crafts",
+     "subject": "চারু ও কারুকলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Islamic Studies",
+     "subject": "ইসলাম শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Hindu Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Christian Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Buddhist Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সচিত্র আরবি পাঠ",
+     "subject": "আরবি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সংস্কৃত",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "পালি",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সংগীত",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    }
+   ]
+  },
+  "Class 7": {
+   "total_books": 44,
+   "count_bangla_version": 22,
+   "count_english_version": 22,
+   "subjects": [
+    "বাংলা",
+    "ইংরেজি",
+    "গণিত",
+    "আইসিটি",
+    "সমাজ ও বিশ্ব",
+    "বিজ্ঞান",
+    "শারীরিক শিক্ষা",
+    "কর্মমুখী শিক্ষা",
+    "কৃষি",
+    "গার্হস্থ্যবিজ্ঞান",
+    "চারু ও কারুকলা",
+    "ইসলাম শিক্ষা",
+    "ধর্ম ও নৈতিক শিক্ষা",
+    "আরবি",
+    "পাঠ্যপুস্তক"
+   ],
+   "bangla_version": [
+    {
+     "title": "সপ্তবর্ণা",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "আনন্দপাঠ",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "English Grammar and Composition",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    },
+    {
+     "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+     "subject": "আইসিটি · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "বিজ্ঞান",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+     "subject": "শারীরিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "কর্ম ও জীবনমুখী শিক্ষা",
+     "subject": "কর্মমুখী শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "কৃষিশিক্ষা",
+     "subject": "কৃষি · বাংলা ভার্সন"
+    },
+    {
+     "title": "গার্হস্থ্যবিজ্ঞান",
+     "subject": "গার্হস্থ্যবিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "চারু ও কারুকলা",
+     "subject": "চারু ও কারুকলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "খ্রীষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "সহজ আরবি পাঠ",
+     "subject": "আরবি · বাংলা ভার্সন"
+    },
+    {
+     "title": "সংস্কৃত",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    },
+    {
+     "title": "পালি",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    },
+    {
+     "title": "সংগীত",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    }
+   ],
+   "english_version": [
+    {
+     "title": "সপ্তবর্ণা",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "আনন্দপাঠ",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English Grammar and Composition",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Mathematics",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Information And Communication Technology",
+     "subject": "আইসিটি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Bangladesh And Global Studies",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Science",
+     "subject": "বিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Physical Education and Health",
+     "subject": "শারীরিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Work and Life Oriented Education",
+     "subject": "কর্মমুখী শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Agriculture Studies",
+     "subject": "কৃষি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Home Science",
+     "subject": "গার্হস্থ্যবিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Arts and Crafts",
+     "subject": "চারু ও কারুকলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Islamic Studies",
+     "subject": "ইসলাম শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Hindu Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Christian Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Buddhist Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সহজ আরবি পাঠ",
+     "subject": "আরবি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সংস্কৃত",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "পালি",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সংগীত",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    }
+   ]
+  },
+  "Class 8": {
+   "total_books": 44,
+   "count_bangla_version": 22,
+   "count_english_version": 22,
+   "subjects": [
+    "বাংলা",
+    "ইংরেজি",
+    "গণিত",
+    "আইসিটি",
+    "সমাজ ও বিশ্ব",
+    "বিজ্ঞান",
+    "শারীরিক শিক্ষা",
+    "কর্মমুখী শিক্ষা",
+    "কৃষি",
+    "গার্হস্থ্যবিজ্ঞান",
+    "চারু ও কারুকলা",
+    "ইসলাম শিক্ষা",
+    "ধর্ম ও নৈতিক শিক্ষা",
+    "আরবি",
+    "পাঠ্যপুস্তক"
+   ],
+   "bangla_version": [
+    {
+     "title": "সাহিত্য-কণিকা",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "আনন্দপাঠ",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "English Grammar and Composition",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    },
+    {
+     "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+     "subject": "আইসিটি · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "বিজ্ঞান",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+     "subject": "শারীরিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "কর্ম ও জীবনমুখী শিক্ষা",
+     "subject": "কর্মমুখী শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "কৃষিশিক্ষা",
+     "subject": "কৃষি · বাংলা ভার্সন"
+    },
+    {
+     "title": "গার্হস্থ্যবিজ্ঞান",
+     "subject": "গার্হস্থ্যবিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "চারু ও কারুকলা",
+     "subject": "চারু ও কারুকলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "খ্রীষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "সহজ আরবি পাঠ",
+     "subject": "আরবি · বাংলা ভার্সন"
+    },
+    {
+     "title": "সংস্কৃত",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    },
+    {
+     "title": "পালি",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    },
+    {
+     "title": "সংগীত",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    }
+   ],
+   "english_version": [
+    {
+     "title": "সাহিত্য-কণিকা",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "আনন্দপাঠ",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English Grammar and Composition",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Mathematics",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Information And Communication Technology",
+     "subject": "আইসিটি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Bangladesh And Global Studies",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Science",
+     "subject": "বিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Physical Education and Health",
+     "subject": "শারীরিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Work and Life Oriented Education",
+     "subject": "কর্মমুখী শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Agriculture Studies",
+     "subject": "কৃষি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Home Science",
+     "subject": "গার্হস্থ্যবিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Arts and Crafts",
+     "subject": "চারু ও কারুকলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Islamic Studies",
+     "subject": "ইসলাম শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Hindu Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Christian Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Buddhist Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সহজ আরবি পাঠ",
+     "subject": "আরবি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সংস্কৃত",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "পালি",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সংগীত",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    }
+   ]
+  },
+  "Class 9-10": {
+   "total_books": 66,
+   "count_bangla_version": 33,
+   "count_english_version": 33,
+   "subjects": [
+    "বাংলা",
+    "ইংরেজি",
+    "গণিত",
+    "আইসিটি",
+    "বিজ্ঞান",
+    "পদার্থবিজ্ঞান",
+    "জীববিজ্ঞান",
+    "ভূগোল",
+    "সমাজ ও বিশ্ব",
+    "কৃষি",
+    "গার্হস্থ্যবিজ্ঞান",
+    "ব্যবসায়",
+    "ইসলাম শিক্ষা",
+    "ধর্ম ও নৈতিক শিক্ষা",
+    "কর্মমুখী শিক্ষা",
+    "চারু ও কারুকলা",
+    "আরবি",
+    "পাঠ্যপুস্তক"
+   ],
+   "bangla_version": [
+    {
+     "title": "বাংলা সাহিত্য",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলা সহপাঠ",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+     "subject": "বাংলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "English Grammar and Composition",
+     "subject": "ইংরেজি · বাংলা ভার্সন"
+    },
+    {
+     "title": "গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    },
+    {
+     "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+     "subject": "আইসিটি · বাংলা ভার্সন"
+    },
+    {
+     "title": "বিজ্ঞান",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "পদার্থবিজ্ঞান",
+     "subject": "পদার্থবিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "রসায়ন",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "জীববিজ্ঞান",
+     "subject": "জীববিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "উচ্চতর গণিত",
+     "subject": "গণিত · বাংলা ভার্সন"
+    },
+    {
+     "title": "ভূগোল ও পরিবেশ",
+     "subject": "ভূগোল · বাংলা ভার্সন"
+    },
+    {
+     "title": "অর্থনীতি",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "কৃষিশিক্ষা",
+     "subject": "কৃষি · বাংলা ভার্সন"
+    },
+    {
+     "title": "গার্হস্থ্যবিজ্ঞান",
+     "subject": "গার্হস্থ্যবিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "পৌরনীতি ও নাগরিকতা",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "হিসাববিজ্ঞান",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "ফিন্যান্স ও ব্যাংকিং",
+     "subject": "ব্যবসায় · বাংলা ভার্সন"
+    },
+    {
+     "title": "ব্যবসায় উদ্যোগ",
+     "subject": "ব্যবসায় · বাংলা ভার্সন"
+    },
+    {
+     "title": "ইসলাম শিক্ষা",
+     "subject": "ইসলাম শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "হিন্দুধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বৌদ্ধধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "খ্রীষ্টধর্ম শিক্ষা",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "ক্যারিয়ার শিক্ষা",
+     "subject": "কর্মমুখী শিক্ষা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "চারু ও কারুকলা",
+     "subject": "চারু ও কারুকলা · বাংলা ভার্সন"
+    },
+    {
+     "title": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+     "subject": "সমাজ ও বিশ্ব · বাংলা ভার্সন"
+    },
+    {
+     "title": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা",
+     "subject": "বিজ্ঞান · বাংলা ভার্সন"
+    },
+    {
+     "title": "আরবি",
+     "subject": "আরবি · বাংলা ভার্সন"
+    },
+    {
+     "title": "সংস্কৃত",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    },
+    {
+     "title": "পালি",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    },
+    {
+     "title": "সংগীত",
+     "subject": "পাঠ্যপুস্তক · বাংলা ভার্সন"
+    }
+   ],
+   "english_version": [
+    {
+     "title": "বাংলা সাহিত্য",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বাংলা সহপাঠ",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+     "subject": "বাংলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English For Today",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "English Grammar and Composition",
+     "subject": "ইংরেজি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Mathematics",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Information And Communication Technology",
+     "subject": "আইসিটি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Science",
+     "subject": "বিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Physics",
+     "subject": "পদার্থবিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Chemistry",
+     "subject": "বিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Biology",
+     "subject": "জীববিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Higher Mathematics",
+     "subject": "গণিত · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Geography and Environment",
+     "subject": "ভূগোল · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Economics",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Agriculture Studies",
+     "subject": "কৃষি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Home Science",
+     "subject": "গার্হস্থ্যবিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Civics and Citizenship",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Accounting",
+     "subject": "ব্যবসায় · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Finance and Banking",
+     "subject": "ব্যবসায় · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Business Entrepreneurship",
+     "subject": "ব্যবসায় · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Islamic Studies",
+     "subject": "ইসলাম শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Hindu Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Buddhist Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Christian Religion Studies",
+     "subject": "ধর্ম ও নৈতিক শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Career Education",
+     "subject": "কর্মমুখী শিক্ষা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Bangladesh And Global Studies",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Arts and Crafts",
+     "subject": "চারু ও কারুকলা · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "History of Bangladesh and World Civilization",
+     "subject": "সমাজ ও বিশ্ব · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "Physical Education, Health Science and Sports",
+     "subject": "বিজ্ঞান · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "আরবি",
+     "subject": "আরবি · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সংস্কৃত",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "পালি",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    },
+    {
+     "title": "সংগীত",
+     "subject": "পাঠ্যপুস্তক · ইংরেজি ভার্সন"
+    }
+   ]
+  }
+ },
+ "madrasa_stream_2026": {
+  "ibtedayi": {
+   "1": {
+    "count": 6,
+    "books": [
+     {
+      "title": "আমার বাংলা বই",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "English for Today",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "কুরআন মাজিদ ও তাজভিদ",
+      "subject": "কুরআন"
+     },
+     {
+      "title": "আকাইদ ও ফিকহ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "আদদুরুসুল আরাবিয়্যাহ",
+      "subject": "আরবি"
+     }
+    ]
+   },
+   "2": {
+    "count": 6,
+    "books": [
+     {
+      "title": "আমার বাংলা বই",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "English For Today",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "কুরআন মাজিদ ও তাজভিদ",
+      "subject": "কুরআন"
+     },
+     {
+      "title": "আকাইদ ও ফিকহ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "আদদুরুসুল আরাবিয়্যাহ",
+      "subject": "আরবি"
+     }
+    ]
+   },
+   "3": {
+    "count": 8,
+    "books": [
+     {
+      "title": "আমার বাংলা বই",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "English For Today",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "বিজ্ঞান",
+      "subject": "বিজ্ঞান"
+     },
+     {
+      "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "subject": "সমাজ ও বিশ্ব"
+     },
+     {
+      "title": "কুরআন মাজিদ ও তাজভিদ",
+      "subject": "কুরআন"
+     },
+     {
+      "title": "আকাইদ ও ফিকহ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "আদদুরুসুল আরাবিয়্যাহ",
+      "subject": "আরবি"
+     }
+    ]
+   },
+   "4": {
+    "count": 8,
+    "books": [
+     {
+      "title": "আমার বাংলা বই",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "English For Today",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "বিজ্ঞান",
+      "subject": "বিজ্ঞান"
+     },
+     {
+      "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "subject": "সমাজ ও বিশ্ব"
+     },
+     {
+      "title": "কুরআন মাজিদ ও তাজভিদ",
+      "subject": "কুরআন"
+     },
+     {
+      "title": "আকাইদ ও ফিকহ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "আদদুরুসুল আরাবিয়্যাহ",
+      "subject": "আরবি"
+     }
+    ]
+   },
+   "5": {
+    "count": 8,
+    "books": [
+     {
+      "title": "আমার বাংলা বই",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "English For Today",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "বিজ্ঞান",
+      "subject": "বিজ্ঞান"
+     },
+     {
+      "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "subject": "সমাজ ও বিশ্ব"
+     },
+     {
+      "title": "কুরআন মাজিদ ও তাজভিদ",
+      "subject": "কুরআন"
+     },
+     {
+      "title": "আকাইদ ও ফিকহ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "আদদুরুসুল আরাবিয়্যাহ ওয়াল কাওয়াইদ",
+      "subject": "আরবি"
+     }
+    ]
+   }
+  },
+  "dakhil": {
+   "6": {
+    "count": 16,
+    "books": [
+     {
+      "title": "চারুপাঠ",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "English For Today",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "English Grammar and Composition",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "বিজ্ঞান",
+      "subject": "বিজ্ঞান"
+     },
+     {
+      "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "subject": "সমাজ ও বিশ্ব"
+     },
+     {
+      "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "subject": "আইসিটি"
+     },
+     {
+      "title": "কর্ম ও জীবনমুখী শিক্ষা",
+      "subject": "কর্মমুখী শিক্ষা"
+     },
+     {
+      "title": "কৃষিশিক্ষা",
+      "subject": "কৃষি"
+     },
+     {
+      "title": "গার্হস্থ্য বিজ্ঞান",
+      "subject": "গার্হস্থ্যবিজ্ঞান"
+     },
+     {
+      "title": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+      "subject": "শারীরিক শিক্ষা"
+     },
+     {
+      "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "কুরআন মাজিদ ও তাজভিদ",
+      "subject": "কুরআন"
+     },
+     {
+      "title": "আকাইদ ও ফিকহ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+      "subject": "আরবি"
+     },
+     {
+      "title": "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+      "subject": "আরবি"
+     }
+    ]
+   },
+   "7": {
+    "count": 16,
+    "books": [
+     {
+      "title": "সপ্তবর্ণা",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "English For Today",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "English Grammar and Composition",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "বিজ্ঞান",
+      "subject": "বিজ্ঞান"
+     },
+     {
+      "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "subject": "সমাজ ও বিশ্ব"
+     },
+     {
+      "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "subject": "আইসিটি"
+     },
+     {
+      "title": "কর্ম ও জীবনমুখী শিক্ষা",
+      "subject": "কর্মমুখী শিক্ষা"
+     },
+     {
+      "title": "কৃষিশিক্ষা",
+      "subject": "কৃষি"
+     },
+     {
+      "title": "গার্হস্থ্য বিজ্ঞান",
+      "subject": "গার্হস্থ্যবিজ্ঞান"
+     },
+     {
+      "title": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+      "subject": "শারীরিক শিক্ষা"
+     },
+     {
+      "title": "কুরআন মাজিদ ও তাজভিদ",
+      "subject": "কুরআন"
+     },
+     {
+      "title": "আকাইদ ও ফিকহ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+      "subject": "আরবি"
+     },
+     {
+      "title": "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+      "subject": "আরবি"
+     }
+    ]
+   },
+   "8": {
+    "count": 16,
+    "books": [
+     {
+      "title": "সাহিত্য-কণিকা",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "English For Today",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "English Grammar and Composition",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "বিজ্ঞান",
+      "subject": "বিজ্ঞান"
+     },
+     {
+      "title": "বাংলাদেশ ও বিশ্ব পরিচয়",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "subject": "আইসিটি"
+     },
+     {
+      "title": "কর্ম ও জীবনমুখী শিক্ষা",
+      "subject": "কর্মমুখী শিক্ষা"
+     },
+     {
+      "title": "কৃষিশিক্ষা",
+      "subject": "কৃষি"
+     },
+     {
+      "title": "গার্হস্থ্য বিজ্ঞান",
+      "subject": "গার্হস্থ্যবিজ্ঞান"
+     },
+     {
+      "title": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+      "subject": "শারীরিক শিক্ষা"
+     },
+     {
+      "title": "কুরআন মাজিদ ও তাজভিদ",
+      "subject": "কুরআন"
+     },
+     {
+      "title": "আকাইদ ও ফিকহ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+      "subject": "আরবি"
+     },
+     {
+      "title": "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+      "subject": "আরবি"
+     }
+    ]
+   },
+   "9-10": {
+    "count": 22,
+    "books": [
+     {
+      "title": "বাংলা সাহিত্য",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+      "subject": "বাংলা"
+     },
+     {
+      "title": "English For Today",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "English Grammar and Composition",
+      "subject": "ইংরেজি"
+     },
+     {
+      "title": "গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "subject": "সমাজ ও বিশ্ব"
+     },
+     {
+      "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "subject": "আইসিটি"
+     },
+     {
+      "title": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা",
+      "subject": "বিজ্ঞান"
+     },
+     {
+      "title": "ক্যারিয়ার শিক্ষা",
+      "subject": "কর্মমুখী শিক্ষা"
+     },
+     {
+      "title": "পদার্থবিজ্ঞান",
+      "subject": "পদার্থবিজ্ঞান"
+     },
+     {
+      "title": "রসায়ন",
+      "subject": "বিজ্ঞান"
+     },
+     {
+      "title": "জীববিজ্ঞান",
+      "subject": "জীববিজ্ঞান"
+     },
+     {
+      "title": "উচ্চতর গণিত",
+      "subject": "গণিত"
+     },
+     {
+      "title": "পৌরনীতি ও নাগরিকতা",
+      "subject": "সমাজ ও বিশ্ব"
+     },
+     {
+      "title": "গার্হস্থ্যবিজ্ঞান",
+      "subject": "গার্হস্থ্যবিজ্ঞান"
+     },
+     {
+      "title": "কৃষিশিক্ষা",
+      "subject": "কৃষি"
+     },
+     {
+      "title": "কুরআন মাজিদ ও তাজভিদ",
+      "subject": "কুরআন"
+     },
+     {
+      "title": "আকাইদ ও ফিকহ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+      "subject": "আরবি"
+     },
+     {
+      "title": "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+      "subject": "আরবি"
+     },
+     {
+      "title": "হাদিস শরিফ",
+      "subject": "ইসলাম শিক্ষা"
+     },
+     {
+      "title": "ইসলামের ইতিহাস",
+      "subject": "সমাজ ও বিশ্ব"
+     }
+    ]
+   }
+  }
+ },
+ "technical_stream_2026": {
+  "6": {
+   "count": 1,
+   "books": [
+    {
+     "title": "কর্মমুখী প্রকৌশল শিক্ষা-১",
+     "subject": "পাঠ্যপুস্তক"
+    }
+   ]
+  },
+  "7": {
+   "count": 1,
+   "books": [
+    {
+     "title": "কর্মমুখী প্রকৌশল শিক্ষা-২",
+     "subject": "পাঠ্যপুস্তক"
+    }
+   ]
+  },
+  "8": {
+   "count": 1,
+   "books": [
+    {
+     "title": "কর্মমুখী প্রকৌশল শিক্ষা-৩",
+     "subject": "পাঠ্যপুস্তক"
+    }
+   ]
+  },
+  "9": {
+   "count": 60,
+   "books": [
+    {
+     "title": "অ্যাগ্রোবেসড ফুড- ১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অ্যাগ্রোবেসড ফুড- ২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "বিল্ডিং মেইনটেন্যান্স-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "বিল্ডিং মেইনটেন্যান্স-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেল ইলেকট্রনিক্স- ১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেল ইলেকট্রনিক্স- ২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "উড ওয়ার্কিং -১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "উড ওয়ার্কিং -২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অটোমোবাইল অ্যান্ড ইলেকট্রিক বেসিকস-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অটোমোবাইল অ্যান্ড ইলেকট্রিক বেসিকস-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "আইটি সাপোর্ট অ্যান্ড আইওটি বেসিকস-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "আইটি সাপোর্ট অ্যান্ড আইওটি বেসিকস-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "সিভিল কনস্ট্রাকশন অ্যান্ড সেফটি-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "সিভিল কনস্ট্রাকশন অ্যান্ড সেফটি-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "মেকানিক্যাল ড্রাফটিং উইথ ক্যাড-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "মেকানিক্যাল ড্রাফটিং উইথ ক্যাড-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "সিভিল ড্রাফটিং উইথ ক্যাড-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "সিভিল ড্রাফটিং উইথ ক্যাড-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অ্যাপারেল ম্যানুফেকচারিং বেসিকস-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অ্যাপারেল ম্যানুফেকচারিং বেসিকস-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ডাইং, প্রিন্টিং অ্যান্ড ফিনিশিং-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ডাইং, প্রিন্টিং অ্যান্ড ফিনিশিং-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ইলেকট্রিক্যাল মেইনটেন্যান্স ওয়ার্কস-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ইলেকট্রিক্যাল মেইনটেন্যান্স ওয়ার্কস-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফার্ম মেশিনারি-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফার্ম মেশিনারি-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফিস কালচার অ্যান্ড ব্রিডিং-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফিস কালচার অ্যান্ড ব্রিডিং-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফুড প্রসেসিং অ্যান্ড প্রিজারভেশন-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফুড প্রসেসিং অ্যান্ড প্রিজারভেশন-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেল মেকানিক্স-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেল মেকানিক্স-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "লাইভস্টক রিয়ারিং অ্যান্ড ফার্মিং-১",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "লাইভস্টক রিয়ারিং অ্যান্ড ফার্মিং-২",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "মেশিন অপারেশন বেসিকস-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "মেশিন অপারেশন বেসিকস-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "পোল্ট্রি রিয়ারিং অ্যান্ড ফার্মিং-১",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "পোল্ট্রি রিয়ারিং অ্যান্ড ফার্মিং-২",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "পেশেন্ট কেয়ার টেকনিক-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "পেশেন্ট কেয়ার টেকনিক-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেলে ইলেকট্রিক্যাল ওয়ার্কস-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেলে ইলেকট্রিক্যাল ওয়ার্কস-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "প্লাম্বিং অ্যান্ড পাইপ ফিটিংস-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "প্লাম্বিং অ্যান্ড পাইপ ফিটিংস-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "রেফ্রিজারেশন অ্যান্ড এয়ার কন্ডিশনিং-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "রেফ্রিজারেশন অ্যান্ড এয়ার কন্ডিশনিং-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফ্রুট অ্যান্ড ভেজিটেবল কাল্টিভেশন-১",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "ফ্রুট অ্যান্ড ভেজিটেবল কাল্টিভেশন-২",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "উইভিং-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "উইভিং-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ওয়েন্ডিং অ্যান্ড ফেব্রিকেশন-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ওয়েন্ডিং অ্যান্ড ফেব্রিকেশন-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "আর্কিটেকচারাল ড্রাফটিং উইথ ক্যাড-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "আর্কিটেকচারাল ড্রাফটিং উইথ ক্যাড-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "নিটিং-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "নিটিং-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "শ্রিম্প কালচার অ্যান্ড ব্রিডিং-১",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "শ্রিম্প কালচার অ্যান্ড ব্রিডিং-২",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ইঞ্জিনিয়ারিং ড্রয়িং",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "কম্পিউটার এপ্লিকেশন-১",
+     "subject": "আইসিটি"
+    }
+   ]
+  },
+  "10": {
+   "count": 60,
+   "books": [
+    {
+     "title": "অ্যাগ্রোবেসড ফুড- ৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অ্যাগ্রোবেসড ফুড- ৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "বিল্ডিং মেইনটেন্যান্স-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "বিল্ডিং মেইনটেন্যান্স-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেল ইলেকট্রনিক্স- ৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেল ইলেকট্রনিক্স- ৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "উড ওয়ার্কিং -৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "উড ওয়ার্কিং -৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অটোমোবাইল অ্যান্ড ইলেকট্রিক বেসিকস-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অটোমোবাইল অ্যান্ড ইলেকট্রিক বেসিকস-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "আইটি সাপোর্ট অ্যান্ড আইওটি বেসিকস-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "আইটি সাপোর্ট অ্যান্ড আইওটি বেসিকস-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "সিভিল কনস্ট্রাকশন অ্যান্ড সেফটি-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "সিভিল কনস্ট্রাকশন অ্যান্ড সেফটি-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "মেকানিক্যাল ড্রাফটিং উইথ ক্যাড-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "মেকানিক্যাল ড্রাফটিং উইথ ক্যাড-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "সিভিল ড্রাফটিং উইথ ক্যাড-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "সিভিল ড্রাফটিং উইথ ক্যাড-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অ্যাপারেল ম্যানুফেকচারিং বেসিকস-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "অ্যাপারেল ম্যানুফেকচারিং বেসিকস-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ডাইং, প্রিন্টিং অ্যান্ড ফিনিশিং-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ডাইং, প্রিন্টিং অ্যান্ড ফিনিশিং-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ইলেকট্রিক্যাল মেইনটেন্যান্স ওয়ার্কস-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ইলেকট্রিক্যাল মেইনটেন্যান্স ওয়ার্কস-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফার্ম মেশিনারি-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফার্ম মেশিনারি-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফিস কালচার অ্যান্ড ব্রিডিং-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফিস কালচার অ্যান্ড ব্রিডিং-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফুড প্রসেসিং অ্যান্ড প্রিজারভেশন-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফুড প্রসেসিং অ্যান্ড প্রিজারভেশন-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেল মেকানিক্স-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেল মেকানিক্স-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "লাইভস্টক রিয়ারিং অ্যান্ড ফার্মিং-৩",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "লাইভস্টক রিয়ারিং অ্যান্ড ফার্মিং-৪",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "মেশিন অপারেশন বেসিকস-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "মেশিন অপারেশন বেসিকস-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "পোল্ট্রি রিয়ারিং অ্যান্ড ফার্মিং-৩",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "পোল্ট্রি রিয়ারিং অ্যান্ড ফার্মিং-৪",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "পেশেন্ট কেয়ার টেকনিক-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "পেশেন্ট কেয়ার টেকনিক-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেলে ইলেকট্রিক্যাল ওয়ার্কস-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "জেনারেলে ইলেকট্রিক্যাল ওয়ার্কস-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "প্লাম্বিং অ্যান্ড পাইপ ফিটিংস-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "প্লাম্বিং অ্যান্ড পাইপ ফিটিংস-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "রেফ্রিজারেশন অ্যান্ড এয়ার কন্ডিশনিং-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "রেফ্রিজারেশন অ্যান্ড এয়ার কন্ডিশনিং-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ফ্রুট অ্যান্ড ভেজিটেবল কাল্টিভেশন-৩",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "ফ্রুট অ্যান্ড ভেজিটেবল কাল্টিভেশন-৪",
+     "subject": "কৃষি"
+    },
+    {
+     "title": "উইভিং-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "উইভিং-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ওয়েন্ডিং অ্যান্ড ফেব্রিকেশন-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "ওয়েন্ডিং অ্যান্ড ফেব্রিকেশন-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "আর্কিটেকচারাল ড্রাফটিং উইথ ক্যাড-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "আর্কিটেকচারাল ড্রাফটিং উইথ ক্যাড-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "নিটিং-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "নিটিং-৪",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "শ্রিম্প কালচার অ্যান্ড ব্রিডিং-৩",
+     "subject": "পাঠ্যপুস্তক"
+    },
+    {
+     "title": "আত্মকর্মসংস্থান ও ব্যবসায় উদ্যোগ",
+     "subject": "ব্যবসায়"
+    },
+    {
+     "title": "কম্পিউটার এপ্লিকেশন-২",
+     "subject": "আইসিটি"
+    },
+    {
+     "title": "শ্রিম্প কালচার অ্যান্ড ব্রিডিং-৪",
+     "subject": "পাঠ্যপুস্তক"
+    }
+   ]
+  }
+ },
+ "ethnic_minority_2026": {
+  "pre-primary": {
+   "count": 2,
+   "books": [
+    {
+     "title": "আমার বই",
+     "subject": "বাংলা"
+    },
+    {
+     "title": "এসো লিখতে শিখি",
+     "subject": "গল্প ও শিখন"
+    }
+   ]
+  },
+  "primary": {
+   "count": 2,
+   "books": [
+    {
+     "title": "আমার বাংলা বই",
+     "subject": "বাংলা"
+    },
+    {
+     "title": "গণিত",
+     "subject": "গণিত"
+    }
+   ]
+  }
+ },
+ "ssc": {
+  "classes": "Class 9–10",
+  "exam": "SSC (Secondary School Certificate) and equivalent Dakhil / SSC (Vocational) at the end of Class 10",
+  "subjects_count": 10,
+  "notes": "Group system restored from 2025; 2026 SSC follows the abbreviated syllabus with divisions. Bangla and English each have two papers but count as one subject.",
+  "common_compulsory": [
+   {
+    "subject": "Bangla 1st Paper",
+    "code": "101",
+    "papers": 2
+   },
+   {
+    "subject": "Bangla 2nd Paper",
+    "code": "102",
+    "papers": 2
+   },
+   {
+    "subject": "English 1st Paper",
+    "code": "107",
+    "papers": 2
+   },
+   {
+    "subject": "English 2nd Paper",
+    "code": "108",
+    "papers": 2
+   },
+   {
+    "subject": "Mathematics",
+    "code": "109",
+    "papers": 1
+   },
+   {
+    "subject": "Information and Communication Technology (ICT)",
+    "code": "154",
+    "papers": 1
+   },
+   {
+    "subject": "Religion and Moral Education — Islam",
+    "code": "111",
+    "papers": 1
+   },
+   {
+    "subject": "Religion and Moral Education — Hindu",
+    "code": "112",
+    "papers": 1
+   },
+   {
+    "subject": "Religion and Moral Education — Buddhist",
+    "code": "113",
+    "papers": 1
+   },
+   {
+    "subject": "Religion and Moral Education — Christian",
+    "code": "114",
+    "papers": 1
+   },
+   {
+    "subject": "Physical Education, Health Science and Sports",
+    "code": null,
+    "papers": 1
+   },
+   {
+    "subject": "Career Education",
+    "code": null,
+    "papers": 1
+   }
+  ],
+  "optional_for_all": [
+   {
+    "subject": "Agriculture Studies",
+    "code": "134"
+   },
+   {
+    "subject": "Home Science",
+    "code": "151"
+   }
+  ],
+  "groups": {
+   "Science": {
+    "name_bn": "বিজ্ঞান",
+    "compulsory": [
+     {
+      "subject": "Bangladesh and Global Studies",
+      "code": "150"
+     },
+     {
+      "subject": "Physics",
+      "code": "136"
+     },
+     {
+      "subject": "Chemistry",
+      "code": "137"
+     }
+    ],
+    "compulsory_or_optional": [
+     {
+      "subject": "Biology",
+      "code": "138"
+     },
+     {
+      "subject": "Higher Mathematics",
+      "code": "126"
+     }
+    ]
+   },
+   "Humanities": {
+    "name_bn": "মানবিক",
+    "compulsory": [
+     {
+      "subject": "General Science",
+      "code": "127"
+     }
+    ],
+    "compulsory_or_optional": [
+     {
+      "subject": "History of Bangladesh and World Civilization",
+      "code": "153"
+     },
+     {
+      "subject": "Geography and Environment",
+      "code": "110"
+     },
+     {
+      "subject": "Civics and Citizenship",
+      "code": "140"
+     },
+     {
+      "subject": "Economics",
+      "code": "141"
+     }
+    ],
+    "rule": "Choose three of the four as compulsory and the remaining one as the optional (4th) subject."
+   },
+   "Business_Studies": {
+    "name_bn": "ব্যবসায় শিক্ষা",
+    "compulsory": [
+     {
+      "subject": "General Science",
+      "code": "127"
+     },
+     {
+      "subject": "Accounting",
+      "code": "146"
+     },
+     {
+      "subject": "Finance and Banking",
+      "code": "152"
+     },
+     {
+      "subject": "Business Entrepreneurship",
+      "code": "143"
+     }
+    ]
+   }
+  },
+  "exam_2026": {
+   "syllabus": "Abbreviated (short) syllabus for SSC 2026 covering 32 subjects across Science, Business Studies and Humanities; divisions restored.",
+   "mark_distribution": {
+    "without_practical": {
+     "written_essay": 70,
+     "mcq": 30
+    },
+    "with_practical": {
+     "theory": 75,
+     "practical": 25
+    }
+   },
+   "source": "NCTB syllabus notice (28 Dec 2024), reported by bdnews24 (updated 21 Aug 2026)."
+  },
+  "full_syllabus_2027_example": {
+   "note": "Full-syllabus structure used for SSC 2027 (NCTB 2027 syllabus). Example from the Science group.",
+   "rows": [
+    {
+     "subject": "Physics (136)",
+     "creative": "40 (7/4)",
+     "short_answer": "10 (7/5)",
+     "mcq": "25/25",
+     "practical": 25,
+     "total": 100
+    },
+    {
+     "subject": "Chemistry (137)",
+     "creative": "40 (7/4)",
+     "short_answer": "10 (7/5)",
+     "mcq": "25/25",
+     "practical": 25,
+     "total": 100
+    },
+    {
+     "subject": "Biology (138)",
+     "creative": "40 (7/4)",
+     "short_answer": "10 (7/5)",
+     "mcq": "25/25",
+     "practical": 25,
+     "total": 100
+    },
+    {
+     "subject": "Higher Mathematics (126)",
+     "creative": "40 (7/4)",
+     "short_answer": "10 (7/5)",
+     "mcq": "25/25",
+     "practical": 25,
+     "total": 100
+    },
+    {
+     "subject": "Bangladesh and Global Studies (150)",
+     "creative": "50",
+     "short_answer": "20",
+     "mcq": "30/30",
+     "practical": 0,
+     "total": 100
+    }
+   ]
+  }
+ },
+ "hsc": {
+  "classes": "Class 11–12",
+  "exam": "HSC (Higher Secondary Certificate) and equivalent Alim / HSC (Vocational) at the end of Class 12",
+  "subjects_count": 7,
+  "notes": "Bangla, English and ICT are compulsory for every group; each student takes three group subjects (compulsory) plus one optional (4th) subject. Every subject has two papers (1st and 2nd) except ICT. NCTB publishes only the compulsory HSC books; group subjects follow board-approved textbook lists.",
+  "common_compulsory": [
+   {
+    "subject": "Bangla",
+    "name_bn": "বাংলা",
+    "codes": [
+     "101",
+     "102"
+    ]
+   },
+   {
+    "subject": "English",
+    "name_bn": "ইংরেজি",
+    "codes": [
+     "107",
+     "108"
+    ]
+   },
+   {
+    "subject": "Information and Communication Technology (ICT)",
+    "name_bn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+    "codes": [
+     "275"
+    ]
+   }
+  ],
+  "nctb_2026_27_books": [
+   {
+    "title": "সাহিত্যপাঠ",
+    "subject": "বাংলা"
+   },
+   {
+    "title": "সহপাঠ",
+    "subject": "বাংলা"
+   },
+   {
+    "title": "English for Today",
+    "subject": "ইংরেজি"
+   },
+   {
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+    "subject": "আইসিটি"
+   },
+   {
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি (ইংলিশ ভার্সন)",
+    "subject": "ইংরেজি · ইংরেজি ভার্সন"
+   }
+  ],
+  "groups": {
+   "Science": {
+    "name_bn": "বিজ্ঞান",
+    "compulsory": [
+     "Physics (পদার্থবিজ্ঞান)",
+     "Chemistry (রসায়ন)"
+    ],
+    "compulsory_or_optional": [
+     "Biology (জীববিজ্ঞান)",
+     "Higher Mathematics (উচ্চতর গণিত)"
+    ],
+    "optional_examples": [
+     "Geography (ভূগোল)",
+     "Agriculture Studies (কৃষিশিক্ষা)",
+     "Home Science (গার্হস্থ্যবিজ্ঞান)"
+    ],
+    "rule": "One of Biology / Higher Mathematics is compulsory and the other is the optional (4th) subject; some colleges require Biology when Geography is the 4th subject."
+   },
+   "Business_Studies": {
+    "name_bn": "ব্যবসায় শিক্ষা",
+    "compulsory": [
+     "Accounting (হিসাববিজ্ঞান)",
+     "Business Organization and Management (ব্যবসায় সংগঠন ও ব্যবস্থাপনা)",
+     "Finance, Banking and Insurance (ফিন্যান্স, ব্যাংকিং ও বিমা)"
+    ],
+    "optional_examples": [
+     "Production Management and Marketing (উৎপাদন ব্যবস্থাপনা ও বিপণন)",
+     "Economics (অর্থনীতি)",
+     "Geography (ভূগোল)"
+    ]
+   },
+   "Humanities": {
+    "name_bn": "মানবিক",
+    "group_subjects": [
+     {
+      "subject": "Economics",
+      "name_bn": "অর্থনীতি",
+      "codes": [
+       "109",
+       "110"
+      ]
+     },
+     {
+      "subject": "Civics and Good Governance",
+      "name_bn": "পৌরনীতি ও সুশাসন",
+      "codes": [
+       "269",
+       "270"
+      ]
+     },
+     {
+      "subject": "History",
+      "name_bn": "ইতিহাস",
+      "codes": [
+       "304",
+       "305"
+      ],
+      "code_note": "some lists show 303/304"
+     },
+     {
+      "subject": "Islamic History and Culture",
+      "name_bn": "ইসলামের ইতিহাস ও সংস্কৃতি",
+      "codes": [
+       "267",
+       "268"
+      ]
+     },
+     {
+      "subject": "Islamic Studies",
+      "name_bn": "ইসলাম শিক্ষা",
+      "codes": [
+       "249",
+       "250"
+      ]
+     },
+     {
+      "subject": "Sociology",
+      "name_bn": "সমাজবিজ্ঞান",
+      "codes": [
+       "117",
+       "118"
+      ]
+     },
+     {
+      "subject": "Social Work",
+      "name_bn": "সমাজকর্ম",
+      "codes": [
+       "271",
+       "272"
+      ]
+     },
+     {
+      "subject": "Logic",
+      "name_bn": "যুক্তিবিদ্যা",
+      "codes": [
+       "121",
+       "122"
+      ]
+     },
+     {
+      "subject": "Psychology",
+      "name_bn": "মনোবিজ্ঞান",
+      "codes": [
+       "123",
+       "124"
+      ]
+     },
+     {
+      "subject": "Geography",
+      "name_bn": "ভূগোল",
+      "codes": [
+       "125",
+       "126"
+      ]
+     },
+     {
+      "subject": "Statistics",
+      "name_bn": "পরিসংখ্যান",
+      "codes": [
+       "129",
+       "130"
+      ]
+     },
+     {
+      "subject": "Agriculture Studies",
+      "name_bn": "কৃষিশিক্ষা",
+      "codes": [
+       "239",
+       "240"
+      ]
+     },
+     {
+      "subject": "Home Science",
+      "name_bn": "গার্হস্থ্যবিজ্ঞান",
+      "codes": [
+       "273",
+       "274"
+      ]
+     }
+    ],
+    "rule": "Three group subjects compulsory and one optional (4th); usual 4th subjects include Social Work, Geography, Psychology and Statistics."
+   }
+  },
+  "subject_codes_note": "HSC codes listed where consistently published; Accounting, Business Organization, Finance, Production, Physics, Chemistry, Biology and Higher Mathematics codes vary by board list and are omitted here."
+ },
+ "grading": {
+  "scale": [
+   {
+    "marks": "80–100",
+    "grade": "A+",
+    "grade_point": 5.0
+   },
+   {
+    "marks": "70–79",
+    "grade": "A",
+    "grade_point": 4.0
+   },
+   {
+    "marks": "60–69",
+    "grade": "A-",
+    "grade_point": 3.5
+   },
+   {
+    "marks": "50–59",
+    "grade": "B",
+    "grade_point": 3.0
+   },
+   {
+    "marks": "40–49",
+    "grade": "C",
+    "grade_point": 2.0
+   },
+   {
+    "marks": "33–39",
+    "grade": "D",
+    "grade_point": 1.0
+   },
+   {
+    "marks": "0–32",
+    "grade": "F",
+    "grade_point": 0.0
+   }
+  ],
+  "pass_marks": 33,
+  "pass_rule": "At least 33 marks in every subject and separately in the practical where one is held.",
+  "gpa": "Average of grade points of all subjects (Bangla and English each count once although they have two papers).",
+  "fourth_subject_rule": "The optional (4th) subject's grade points above 2.00 are added to the total before averaging; its grade itself is not counted as a separate subject in the GPA denominator."
+ },
+ "library_coverage": {
+  "summary": {
+   "unique_pdf_files": 4546,
+   "total_gb": 60.41,
+   "by_stage": {
+    "HSC": {
+     "files": 840,
+     "gb": 14.61
+    },
+    "Primary": {
+     "files": 674,
+     "gb": 3.03
+    },
+    "SSC": {
+     "files": 1299,
+     "gb": 23.18
+    },
+    "Scholarship": {
+     "files": 55,
+     "gb": 0.36
+    },
+    "Secondary": {
+     "files": 1678,
+     "gb": 19.23
+    }
+   },
+   "catalog_rows": 4550,
+   "dead_source_urls": 3,
+   "duplicate_path_rows": 1
+  },
+  "by_stage_class_subject": {
+   "HSC": {
+    "HSC Board QA": {
+     "Accounting_1st_Paper": 14,
+     "Accounting_2nd_Paper": 14,
+     "Agriculture_Studies_1st_Paper": 11,
+     "Agriculture_Studies_2nd_Paper": 10,
+     "Bangla_1st_Paper": 30,
+     "Bangla_2nd_Paper": 22,
+     "Biology_1st_Paper": 17,
+     "Biology_2nd_Paper": 17,
+     "Business_Organization_and_Management_1st_Paper": 16,
+     "Business_Organization_and_Management_2nd_Paper": 14,
+     "Chemistry_1st_Paper": 10,
+     "Chemistry_2nd_Paper": 10,
+     "English_1st_Paper": 15,
+     "English_2nd_Paper": 20,
+     "Finance_Banking_and_Insurance_1st_Paper": 13,
+     "Finance_Banking_and_Insurance_2nd_Paper": 18,
+     "History_1st_Paper": 12,
+     "History_2nd_Paper": 13,
+     "ICT": 11,
+     "Islamic_Studies_1st_Paper": 11,
+     "Islamic_Studies_2nd_Paper": 11,
+     "Islamic_History_and_Culture_1st_Paper": 11,
+     "Higher_Mathematics_1st_Paper": 15,
+     "Higher_Mathematics_2nd_Paper": 15,
+     "Physics_1st_Paper": 15,
+     "Physics_2nd_Paper": 16,
+     "Production_Management_and_Marketing_1st_Paper": 14,
+     "Production_Management_and_Marketing_2nd_Paper": 14,
+     "Statistics_1st_Paper": 13,
+     "Statistics_2nd_Paper": 14
+    },
+    "HSC Test Papers": {
+     "Bangla_1st_Paper": 14,
+     "Bangla_2nd_Paper": 24,
+     "Business_Organization_and_Management_1st_Paper": 16,
+     "Business_Organization_and_Management_2nd_Paper": 14,
+     "English_1st_Paper": 11,
+     "English_2nd_Paper": 10,
+     "Finance_Banking_and_Insurance_1st_Paper": 13,
+     "Finance_Banking_and_Insurance_2nd_Paper": 18,
+     "Accounting_1st_Paper": 10,
+     "Accounting_2nd_Paper": 1,
+     "ICT": 13,
+     "Islamic_History_and_Culture_1st_Paper": 10,
+     "Islamic_Studies_1st_Paper": 11,
+     "Islamic_Studies_2nd_Paper": 11,
+     "History_1st_Paper": 12,
+     "History_2nd_Paper": 13,
+     "Biology_1st_Paper": 19,
+     "Biology_2nd_Paper": 19,
+     "Agriculture_Studies_1st_Paper": 10,
+     "Agriculture_Studies_2nd_Paper": 9,
+     "Physics_1st_Paper": 17,
+     "Physics_2nd_Paper": 18,
+     "Statistics_1st_Paper": 12,
+     "Statistics_2nd_Paper": 13,
+     "Chemistry_1st_Paper": 12,
+     "Chemistry_2nd_Paper": 12,
+     "Higher_Mathematics_1st_Paper": 17,
+     "Higher_Mathematics_2nd_Paper": 17,
+     "Production_Management_and_Marketing_1st_Paper": 14,
+     "Production_Management_and_Marketing_2nd_Paper": 14
+    }
+   },
+   "SSC": {
+    "SSC 2027 Test Papers": {
+     "Bangla_1st_Paper": 53,
+     "Bangla_2nd_Paper": 28,
+     "Bangladesh_and_Global_Studies": 36,
+     "Biology": 92,
+     "Chemistry": 75,
+     "English_1st_Paper": 72,
+     "English_2nd_Paper": 58,
+     "Higher_Mathematics": 35,
+     "ICT": 40,
+     "Religion_and_Moral_Education/Islam": 46,
+     "Mathematics": 78,
+     "Physics": 90
+    },
+    "SSC 2026": {
+     "Mathematics": 35,
+     "SSC_500_MCQ": 12,
+     "Scholarship_Results_2026": 3,
+     "SSC_Supplement_2026": 13,
+     "English_1st_Paper": 11,
+     "English_2nd_Paper": 47,
+     "Religion_and_Moral_Education/Islam": 7,
+     "Higher_Mathematics": 9,
+     "Biology": 8,
+     "Information_and_Communication_Technology": 6,
+     "Physics": 8,
+     "Bangladesh_and_Global_Studies": 6,
+     "Bangla_1st_Paper": 18,
+     "Bangla_2nd_Paper": 10,
+     "Chemistry": 7
+    },
+    "SSC 2027 Supplement": {
+     "Accounting": 16,
+     "Agriculture_Studies": 12,
+     "Bangla_1st_Paper": 36,
+     "Bangla_2nd_Paper": 12,
+     "Bangladesh_and_Global_Studies": 19,
+     "Biology": 19,
+     "Business_Entrepreneurship": 16,
+     "Chemistry": 17,
+     "Civics_and_Citizenship": 14,
+     "Home_Science": 23,
+     "Economics": 14,
+     "English_1st_Paper": 21,
+     "English_2nd_Paper": 17,
+     "Finance_and_Banking": 17,
+     "Geography_and_Environment": 19,
+     "Higher_Mathematics": 19,
+     "Religion_and_Moral_Education/Hindu": 14,
+     "History_of_Bangladesh_and_World_Civilization": 17,
+     "Information_and_Communication_Technology": 11,
+     "Religion_and_Moral_Education/Islam": 9,
+     "Mathematics": 21,
+     "Physics": 18,
+     "General_Science": 15
+    }
+   },
+   "Scholarship": {
+    "Class 08 Scholarship": {
+     "Bangla": 9,
+     "Bangladesh_and_Global_Studies": 7,
+     "Science": 7,
+     "English": 18,
+     "Mathematics": 8
+    },
+    "Class 05 Scholarship 2026": {
+     "Bangla": 1,
+     "English": 1,
+     "Mathematics": 1,
+     "Science": 1,
+     "Bangladesh_and_Global_Studies": 1,
+     "Religion_and_Moral_Education/Islam": 1
+    }
+   },
+   "Primary": {
+    "Class 01": {
+     "Madrasa_Ibtedayi/Aqaid_and_Fiqh": 4,
+     "Madrasa_Ibtedayi/Ad-durusul_Arabiyyah": 26,
+     "English": 5,
+     "Madrasa_Ibtedayi/Quran_Majid_and_Tajweed": 4,
+     "Mathematics": 16,
+     "Bangla": 5
+    },
+    "Class 02": {
+     "English": 26,
+     "Madrasa_Ibtedayi/Aqaid_and_Fiqh": 4,
+     "Madrasa_Ibtedayi/Ad-durusul_Arabiyyah": 19,
+     "Madrasa_Ibtedayi/Quran_Majid_and_Tajweed": 4,
+     "Mathematics": 8,
+     "Bangla": 33
+    },
+    "Class 03": {
+     "Bangla": 36,
+     "Madrasa_Ibtedayi/Aqaid_and_Fiqh": 6,
+     "Madrasa_Ibtedayi/Ad-durusul_Arabiyyah": 20,
+     "English": 13,
+     "Religion_and_Moral_Education/Islam": 8,
+     "Madrasa_Ibtedayi/Quran_Majid_and_Tajweed": 3,
+     "Religion_and_Moral_Education/Christian": 7,
+     "Mathematics": 15,
+     "Bangladesh_and_Global_Studies": 16,
+     "Science": 14,
+     "Religion_and_Moral_Education/Buddhist": 11,
+     "Religion_and_Moral_Education/Hindu": 8
+    },
+    "Class 04": {
+     "Bangla": 29,
+     "Bangladesh_and_Global_Studies": 15,
+     "Religion_and_Moral_Education/Buddhist": 6,
+     "English": 24,
+     "Religion_and_Moral_Education/Hindu": 6,
+     "Religion_and_Moral_Education/Islam": 6,
+     "Mathematics": 12,
+     "Science": 12
+    },
+    "Class 05": {
+     "Bangla": 67,
+     "Bangladesh_and_Global_Studies": 34,
+     "Religion_and_Moral_Education/Buddhist": 6,
+     "Religion_and_Moral_Education/Christian": 6,
+     "English": 66,
+     "Religion_and_Moral_Education/Hindu": 12,
+     "Religion_and_Moral_Education/Islam": 12,
+     "Mathematics": 22,
+     "Science": 28
+    }
+   },
+   "Secondary": {
+    "Class 10": {
+     "Mathematics": 17
+    },
+    "Class 06": {
+     "Agriculture_Studies": 14,
+     "Bangladesh_and_Global_Studies": 19,
+     "English_1st_Paper": 84,
+     "English_2nd_Paper": 74,
+     "Information_and_Communication_Technology": 7,
+     "Mathematics": 42,
+     "Physical_Education_and_Health": 12,
+     "Science": 30,
+     "Bangla_1st_Paper": 58
+    },
+    "Class 07": {
+     "Agriculture_Studies": 8,
+     "Arts_and_Crafts": 9,
+     "Bangla_1st_Paper": 30,
+     "Bangla_2nd_Paper": 33,
+     "Bangladesh_and_Global_Studies": 14,
+     "Religion_and_Moral_Education/Buddhist": 13,
+     "Home_Science": 15,
+     "English_1st_Paper": 13,
+     "English_2nd_Paper": 52,
+     "Religion_and_Moral_Education/Hindu": 10,
+     "Information_and_Communication_Technology": 9,
+     "Religion_and_Moral_Education/Islam": 8,
+     "Mathematics": 25,
+     "Physical_Education_and_Health": 8,
+     "Science": 17,
+     "Work_and_Life_Oriented_Education": 5,
+     "Madrasa_Dakhil/Aqaid_and_Fiqh": 3,
+     "Madrasa_Dakhil/Al-Lughatul_Arabiyyatul_Ittisaliyyah": 22,
+     "Madrasa_Dakhil/Quran_Majid_and_Tajweed": 4
+    },
+    "Class 08": {
+     "Agriculture_Studies": 8,
+     "Bangla_1st_Paper": 60,
+     "Bangla_2nd_Paper": 35,
+     "Bangladesh_and_Global_Studies": 31,
+     "English_1st_Paper": 39,
+     "English_2nd_Paper": 66,
+     "Information_and_Communication_Technology": 15,
+     "Mathematics": 29,
+     "Physical_Education_and_Health": 12,
+     "Science": 33,
+     "Work_and_Life_Oriented_Education": 11
+    },
+    "Class 09": {
+     "Bangla_1st_Paper": 70,
+     "Bangla_2nd_Paper": 26,
+     "Bangladesh_and_Global_Studies": 36,
+     "Biology": 67,
+     "Religion_and_Moral_Education/Buddhist": 13,
+     "Chemistry": 58,
+     "English_1st_Paper": 27,
+     "English_2nd_Paper": 61,
+     "Geography_and_Environment": 35,
+     "Higher_Mathematics": 70,
+     "Religion_and_Moral_Education/Hindu": 28,
+     "History_of_Bangladesh_and_World_Civilization": 15,
+     "Information_and_Communication_Technology": 25,
+     "Religion_and_Moral_Education/Islam": 26,
+     "Mathematics": 65,
+     "Physics": 62
+    }
+   }
+  },
+  "coverage_notes": [
+   "The archive holds study guides, test papers, board-question analyses, supplements and scholarship booklets that follow the NCTB curriculum — not the NCTB textbooks themselves.",
+   "Primary (Class 1–5): Bangla, English and Mathematics for every class; Science, Bangladesh and Global Studies and Religion and Moral Education for Class 3–5 (Class 4 has Islam, Hindu and Buddhist but no Christian booklet). Ibtedayi subjects (Ad-durusul Arabiyyah, Aqaid and Fiqh, Quran Majid and Tajweed) are present for Class 1–3.",
+   "Secondary (Class 6–8): coverage is strongest in Bangla, English, Mathematics, Science, BGS, ICT, Agriculture, Physical Education and (Class 7) Arts and Crafts, Home Science, Work and Life Oriented Education, Religion and Dakhil subjects. Class 6 has no Bangla 2nd Paper or religion guides; Class 8 has no religion, Home Science or Arts guides.",
+   "Class 9: 16 subject folders — Bangla 1st/2nd, English 1st/2nd, Mathematics, Higher Mathematics, Physics, Chemistry, Biology, BGS, Geography and Environment, History of Bangladesh and World Civilization, ICT, and Islam/Hindu/Buddhist religion. Class 10 contains only a Mathematics suggestion set (17 PDFs).",
+   "SSC: SSC 2026 has 200 files (Bangla, English, Mathematics, Higher Mathematics, Physics, Chemistry, Biology, BGS, ICT, Islam, SSC 500 MCQ, SSC Supplement 2026, Math Supplement 2026, Made Easy Test Paper, Dakhil scholarship results). SSC 2027 Supplement covers 23 subjects across all groups; SSC 2027 Test Papers cover 12 subjects (Common: Bangla 1st/2nd, English 1st/2nd, Mathematics, ICT, Islam; Science: Physics, Chemistry, Biology, Higher Mathematics, BGS) split into Questions and Answers.",
+   "HSC: Board QA and Test Papers each cover the same 30 subject papers (Common: Bangla 1st/2nd, English 1st/2nd, ICT; Science: Physics, Chemistry, Biology, Higher Mathematics 1st/2nd; Business Studies: Accounting, Business Organization and Management, Finance Banking and Insurance, Production Management and Marketing 1st/2nd; Humanities: History, Islamic History and Culture 1st, Islamic Studies, Statistics 1st/2nd; Optional: Agriculture Studies 1st/2nd).",
+   "Scholarship: Class 5 Scholarship 2026 (6 subject booklets) and Class 8 Scholarship (Bangla, English, Mathematics, Science, BGS — 49 booklets)."
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------------------
+# Guide Book BD — .gitignore
+# ---------------------------------------------------------------------------
+
+# 60.41 GB PDF library (4,546 files). Kept local; rebuild with tools/download_all.py
+# into this folder (the mapping and manifest are committed).
+library/
+
+# Partial downloads and decryption temporaries
+*.part
+*.unlocked.tmp
+
+# Local archive snapshots (not part of the repository)
+library.zip
+library.zip.part
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/

@@ -1,0 +1,24 @@
+{
+  "catalog_rows": 4550,
+  "status": {
+    "downloaded": 4546,
+    "missing-server-404": 3,
+    "duplicate-path": 1
+  },
+  "pdf_files_on_disk": 4546,
+  "total_gb": 60.41,
+  "by_stage": {
+    "HSC": 840,
+    "Primary": 674,
+    "SSC": 1299,
+    "Scholarship": 55,
+    "Secondary": 1678
+  },
+  "missing_files": 0,
+  "size_mismatches": 0,
+  "invalid_headers": 0,
+  "part_files": 0,
+  "non_pdf_files": 0,
+  "unlisted_files": 0,
+  "empty_dirs": 0
+}
